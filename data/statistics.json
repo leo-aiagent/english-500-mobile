@@ -1,0 +1,74 @@
+{
+  "lessons": 500,
+  "levels": [
+    {
+      "level": 1,
+      "count": 100,
+      "distinctCoreEntries": 251
+    },
+    {
+      "level": 2,
+      "count": 100,
+      "distinctCoreEntries": 268
+    },
+    {
+      "level": 3,
+      "count": 100,
+      "distinctCoreEntries": 367
+    },
+    {
+      "level": 4,
+      "count": 100,
+      "distinctCoreEntries": 271
+    },
+    {
+      "level": 5,
+      "count": 100,
+      "distinctCoreEntries": 292
+    }
+  ],
+  "categories": {
+    "daily": 350,
+    "work": 100,
+    "trade": 50
+  },
+  "words": 846,
+  "phrases": 40,
+  "totalEntries": 886,
+  "grammar": {
+    "be": 17,
+    "can": 11,
+    "clauses": 18,
+    "comparison": 30,
+    "conditional": 17,
+    "countable": 12,
+    "frequency": 11,
+    "future": 28,
+    "gerund": 16,
+    "have": 9,
+    "imperatives": 39,
+    "infinitive": 21,
+    "modals": 16,
+    "negatives": 6,
+    "passive": 7,
+    "past": 33,
+    "past-continuous": 6,
+    "phrasal-verbs": 11,
+    "prepositions": 10,
+    "present": 19,
+    "present-continuous": 13,
+    "present-perfect": 29,
+    "questions": 59,
+    "requests": 57,
+    "there-be": 5
+  },
+  "recycledEntries": 517,
+  "unreferencedEntries": [],
+  "duplicateSentences": 0,
+  "courseSha256": "021b5528c05e48c856e6197d5945db3b86b8d1045bb72b01005aa85695b64363",
+  "notes": [
+    "词形按lemma归并；短语单列。词义学习记录按senseId保存。",
+    "结构与引用自动验收不等同独立英语专家逐条审校。",
+    "高频覆盖率仅在取得合法词表并计算后才能报告，不以词库条数代替。"
+  ]
+}
