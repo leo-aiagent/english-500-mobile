@@ -1,4 +1,5 @@
 {
+  "audioCacheRevision": "021b5528c05e",
   "lessons": 500,
   "levels": [
     {
@@ -65,7 +66,7 @@
   "recycledEntries": 517,
   "unreferencedEntries": [],
   "duplicateSentences": 0,
-  "courseSha256": "021b5528c05e48c856e6197d5945db3b86b8d1045bb72b01005aa85695b64363",
+  "courseSha256": "3cb6a6ad3edca9a398edc6d870f3a06993a907d61d4f5abfde71db82b8f84762",
   "notes": [
     "词形按lemma归并；短语单列。词义学习记录按senseId保存。",
     "结构与引用自动验收不等同独立英语专家逐条审校。",

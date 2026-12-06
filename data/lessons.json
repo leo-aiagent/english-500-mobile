@@ -19585,7 +19585,7 @@
     "scene": "职场·薪资",
     "grammarId": "passive",
     "en": "Staff are paid at the end of each month.",
-    "zh": "员工每个月月底领工资。",
+    "zh": "工作人员每个月月底领工资。",
     "pattern": "主语 + be + 过去分词 + 时间",
     "grammarNote": "are paid 是一般现在时被动，描述惯常安排；at the end of 表示在……末尾。",
     "pronunciation": "重读 STAFF、PAID、END、EACH MONTH；paid at 可连读。",
@@ -19593,7 +19593,7 @@
       {
         "wordId": "w_1562206543da",
         "senseId": "w_1562206543da_a1f5d5",
-        "meaning": "员工"
+        "meaning": "工作人员"
       },
       {
         "wordId": "w_9350872d712a",
@@ -19614,7 +19614,7 @@
     "substitutions": [
       {
         "en": "Staff are trained at the start of each year.",
-        "zh": "员工每年年初接受培训。"
+        "zh": "工作人员每年年初接受培训。"
       }
     ],
     "pitfall": "pay 的过去分词是 paid，不是 payed。"

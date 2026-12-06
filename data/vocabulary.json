@@ -41535,7 +41535,7 @@
     "lemma": "staff",
     "ipa": "stæf",
     "pos": "n. / v.",
-    "meaning": "员工",
+    "meaning": "工作人员",
     "otherMeanings": [
       "给……配备人员"
     ],
@@ -41551,7 +41551,7 @@
     "senses": [
       {
         "id": "w_1562206543da_a1f5d5",
-        "meaning": "员工",
+        "meaning": "工作人员",
         "lessonIds": [
           443
         ]
@@ -41559,7 +41559,7 @@
     ],
     "example": {
       "en": "Staff are paid at the end of each month.",
-      "zh": "员工每个月月底领工资。"
+      "zh": "工作人员每个月月底领工资。"
     },
     "isPhrase": false,
     "notes": []
