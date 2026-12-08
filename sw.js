@@ -1,4 +1,4 @@
-const PREFIX="english500-mobile-", SHELL="english500-mobile-shell-80fd42bbee74", AUDIO="english500-mobile-audio-021b5528c05e", FILES=["assets/index-C5t2JSEt.css","assets/index-D2sdRfGe.js","data/lessons.csv","data/lessons.json","data/statistics.json","data/vocabulary.csv","data/vocabulary.json","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","index.html","manifest.webmanifest"];
+const PREFIX="english500-mobile-", SHELL="english500-mobile-shell-cde492504ae7", AUDIO="english500-mobile-audio-021b5528c05e", FILES=["assets/main-CilB00Ay.css","assets/main-DWu81mn9.js","data/lessons.csv","data/lessons.json","data/statistics.json","data/vocabulary.csv","data/vocabulary.json","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","index.html","manifest.webmanifest","shortcut.html"];
 const root=new URL(self.registration.scope),urlFor=p=>new URL(p,root).href;
 self.addEventListener('install',event=>event.waitUntil(caches.open(SHELL).then(c=>c.addAll(FILES.map(path=>new Request(urlFor(path),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==SHELL&&k!==AUDIO).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
@@ -25,7 +25,8 @@ self.addEventListener('fetch',event=>{
     }
     if(req.mode==='navigate'){
       try{const r=await fetch(req);if(r.ok)return r;}catch{}
-      const index=await c.match(urlFor('index.html'));if(index){const headers=new Headers(index.headers);headers.delete('content-encoding');headers.delete('content-length');return new Response(index.body,{status:200,headers});}
+      const entry=relative==='shortcut.html'?'shortcut.html':'index.html';
+      const index=await c.match(urlFor(entry));if(index){const headers=new Headers(index.headers);headers.delete('content-encoding');headers.delete('content-length');return new Response(index.body,{status:200,headers});}
       return new Response('请首次联网加载课程',{status:503});
     }
     const cached=await c.match(req);if(cached)return cached;
